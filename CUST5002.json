@@ -1,0 +1,183 @@
+{
+    "CUST5002": {
+        "customer_summary": {
+            "user_id": "CUST5002",
+            "full_name": "Sarah Thompson",
+            "loyalty_tier": "Gold",
+            "preferences_activity": [
+                "Museum visits",
+                "City walks",
+                "Gym access",
+                "Fitness training",
+                "Sauna"
+            ]
+        },
+        "booking_details": {
+            "property_name": "Premier Inn Birmingham City Centre (Exchange Square)",
+            "check_in": "2025-11-21",
+            "check_out": "2025-11-23"
+        },
+        "property_facilities": [
+            "Chargeable offsite parking - £9.99 per day",
+            "Rooms with a view",
+            "Air conditioning",
+            "Unlimited Continental Breakfast - £8.99",
+            "Restaurant",
+            "Free Wi-Fi",
+            "Accessible",
+            "Premier Plus rooms",
+            "Accessible Wetroom",
+            "Lift",
+            "Luggage facilities"
+        ],
+        "filtered_attractions": [
+			{
+				"name": "West Midlands Police Museum",
+				"category": "Museum",
+				"distance_from_hotel": "0.2 miles",
+				"entry_fee": "£8.00",
+				"tags": [
+				"history",
+				"family-friendly",
+				"indoor"
+				],
+				"image_url": "https://example.com/images/police-museum.jpg",
+				"offers_details": "Guided tours available"
+			},
+			{
+				"name": "Black Sabbath Bench & Bridge",
+				"category": "Landmark",
+				"distance_from_hotel": "1.2 miles",
+				"entry_fee": "Free",
+				"tags": [
+				"music",
+				"free",
+				"outdoors",
+				"photo-spot"
+				],
+				"image_url": "https://blacksabbathbench.co.uk/wp-content/uploads/2022/08/Bench1-.jpeg",
+				"offers_details": "None"
+			},
+			{
+				"name": "Escape Hunt Birmingham",
+				"category": "Fun & Games",
+				"distance_from_hotel": "0.1 miles",
+				"entry_fee": "£25.00",
+				"tags": [
+				"group",
+				"indoor",
+				"paid"
+				],
+				"image_url": "https://example.com/images/escape-hunt.jpg",
+				"offers_details": "Multiple themed adventures"
+			},
+			{
+				"name": "Roundhouse Birmingham",
+				"category": "Tours",
+				"distance_from_hotel": "1.5 miles",
+				"entry_fee": "Free",
+				"tags": [
+				"heritage",
+				"eco-friendly",
+				"outdoors"
+				],
+				"image_url": "https://www.roundhousebirmingham.org.uk/images/kayak.jpg",
+				"offers_details": "Kayak tours, walking trails, and heritage experiences"
+			},
+			{
+				"name": "PureGym Birmingham City Centre",
+				"category": "Fitness",
+				"distance_from_hotel": "1.1 miles",
+				"entry_fee": "£15.99",
+				"tags": [
+				"fitness",
+				"indoor",
+				"paid"
+				],
+				"image_url": "https://www.puregym.com/images/birmingham.jpg",
+				"offers_details": "24/7 access, no contract required"
+			},
+			{
+				"name": "Tony Hancock Statue",
+				"category": "Landmark",
+				"distance_from_hotel": "0.1 miles",
+				"entry_fee": "Free",
+				"tags": [
+				"free",
+				"photo-spot",
+				"culture"
+				],
+				"image_url": "https://example.com/images/hancock-statue.jpg",
+				"offers_details": "None"
+			},
+			{
+				"name": "Mr Mulligans Birmingham",
+				"category": "Mini Golf",
+				"distance_from_hotel": "1.3 miles",
+				"entry_fee": "£12.00",
+				"tags": [
+				"fun",
+				"indoor",
+				"paid"
+				],
+				"image_url": "https://mrmulligan.com/images/birmingham.jpg",
+				"offers_details": "Themed courses, food, and cocktails"
+			},
+			{
+				"name": "Priory Square Clock Tower",
+				"category": "Landmark",
+				"distance_from_hotel": "0.1 miles",
+				"entry_fee": "Free",
+				"tags": [
+				"free",
+				"historic",
+				"photo-spot"
+				],
+				"image_url": "https://example.com/images/clocktower.jpg",
+				"offers_details": "None"
+			},
+			{
+				"name": "Geek Retreat Birmingham",
+				"category": "Entertainment",
+				"distance_from_hotel": "0.2 miles",
+				"entry_fee": "Free",
+				"tags": [
+				"indoor",
+				"free",
+				"gaming"
+				],
+				"image_url": "https://example.com/images/geek-retreat.jpg",
+				"offers_details": "Cafe, board games, comics, and card tournaments"
+			},
+			{
+				"name": "Cadbury World",
+				"category": "Amusement park",
+				"distance_from_hotel": "4.8 miles",
+				"entry_fee": "£19.00",
+				"tags": [
+				"family-friendly",
+				"chocolate",
+				"indoor",
+				"interactive",
+				"paid"
+				],
+				"image_url": "https://a.mktgcdn.com/p/aL-j-WEAraXwDjefzDjGvo4x7s0ZvV0fwxBy5oT_NNw/1593x1215.jpg",
+				"offers_details": "4D Chocolate Adventure and Crunchie Rollercoaster ride"
+			},
+			{
+				"name": "Scruffy Murphys",
+				"category": "Nightlife",
+				"distance_from_hotel": "0.1 miles",
+				"entry_fee": "Free",
+				"tags": [
+				"music",
+				"free",
+				"pub"
+				],
+				"image_url": "https://example.com/images/scruffy-murphys.jpg",
+				"offers_details": "Classic rock pub with live music"
+			}
+		]
+ 
+    }
+}

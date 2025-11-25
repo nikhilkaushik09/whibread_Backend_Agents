@@ -1,0 +1,165 @@
+{
+    "CUST5001": {
+        "customer_summary": {
+            "user_id": "CUST5001",
+            "full_name": "James Wilson",
+            "loyalty_tier": "Gold",
+            "preferences_activity": [
+                "Museum visits",
+                "City walks",
+                "Gym access",
+                "Fitness training",
+                "Sauna"
+            ]
+        },
+        "booking_details": {
+            "property_name": "Premier Inn Birmingham NEC/Airport",
+            "check_in": "2025-11-21",
+            "check_out": "2025-11-23"
+        },
+        "property_facilities": [
+            "Chargeable offsite parking",
+            "Rooms with a view",
+            "Air conditioning",
+            "Unlimited Premier Inn breakfast - £10.99",
+            "Restaurant",
+            "Free Wi-Fi",
+            "Accessible",
+            "Premier Plus rooms",
+            "Accessible Wetroom",
+            "Lift",
+            "Luggage facilities"
+        ],
+        "filtered_attractions": [
+            {
+                "name": "PureGym Birmingham City Centre",
+                "category": "Fitness",
+                "distance_from_hotel": "8.1 miles",
+                "entry_fee": "£5.0",
+                "tags": [
+                "fitness",
+                "indoor",
+                "paid"
+                ],
+                "image_url": "https://s3.eu-central-1.amazonaws.com/uberall-userpics-prod/4704181/KX95FFcG8X.jpg"
+            },
+            {
+                "name": "War Memorial Park Coventry",
+                "category": "Park",
+                "distance_from_hotel": "9.0 miles",
+                "entry_fee": "£0.0",
+                "tags": [
+                "historic",
+                "outdoors",
+                "free",
+                "memorial"
+                ],
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Monument_in_War_Memorial_Park_in_Coventry_14g06.jpg%22"
+            },
+            {
+                "name": "Black Sabbath Bench & Bridge",
+                "category": "Landmark",
+                "distance_from_hotel": "8.4 miles",
+                "entry_fee": "£0.0",
+                "tags": [
+                "music",
+                "free",
+                "outdoors",
+                "photo-spot"
+                ],
+                "image_url": "https://blacksabbathbench.co.uk/wp-content/uploads/2022/08/Bench1-.jpeg"
+            },
+            {
+                "name": "National Motorcycle Museum",
+                "category": "Museum",
+                "distance_from_hotel": "0.8 miles",
+                "entry_fee": "£10.0",
+                "tags": [
+                "museum",
+                "paid",
+                "indoor",
+                "family-friendly"
+                ],
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/National_Motorcycle_Museum.jpg"
+            },
+            {
+                "name": "Resorts World Birmingham",
+                "category": "Entertainment",
+                "distance_from_hotel": "0.3 miles",
+                "entry_fee": "£0.0",
+                "tags": [
+                "shopping",
+                "dining",
+                "free",
+                "indoor"
+                ],
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Resorts_World_Birmingham.jpg"
+            },
+            {
+                "name": "Santai Spa",
+                "category": "Wellness",
+                "distance_from_hotel": "0.4 miles",
+                "entry_fee": "£25.0",
+                "tags": [
+                "spa",
+                "wellness",
+                "paid",
+                "indoor"
+                ],
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Santai_Spa.jpg"
+            },
+            {
+                "name": "Sheldon Country Park",
+                "category": "Park",
+                "distance_from_hotel": "1.2 miles",
+                "entry_fee": "£0.0",
+                "tags": [
+                "outdoors",
+                "family-friendly",
+                "free",
+                "nature"
+                ],
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Sheldon_Country_Park.jpg"
+            },
+            {
+                "name": "Escape Hunt Birmingham",
+                "category": "Fun & Games",
+                "distance_from_hotel": "0.3 miles",
+                "entry_fee": "£25.0",
+                "tags": [
+                "group",
+                "indoor",
+                "paid",
+                "entertainment"
+                ],
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Escape_Hunt_Birmingham.jpg"
+            },
+            {
+                "name": "Cadbury World",
+                "category": "Museum",
+                "distance_from_hotel": "8.7 miles",
+                "entry_fee": "£19.0",
+                "tags": [
+                "family-friendly",
+                "indoor",
+                "paid",
+                "chocolate"
+                ],
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Cadbury_World.jpg"
+            },
+            {
+                "name": "Antiques for Everyone",
+                "category": "Event",
+                "distance_from_hotel": "0.2 miles",
+                "entry_fee": "£12.0",
+                "tags": [
+                "antiques",
+                "indoor",
+                "paid",
+                "event"
+                ],
+                "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Antiques_for_Everyone.jpg"
+            }
+        ]
+    }
+}
